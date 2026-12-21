@@ -71,9 +71,9 @@
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/github/stars/CRIMSONHydra/HLD-typeahead-proj?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/CRIMSONHydra/codeturtle"><b>codeturtle</b></a><br/>
+      <a href="https://github.com/CRIMSONHydra/genai"><b>genai</b></a><br/>
       <sub>No description yet.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/github/stars/CRIMSONHydra/codeturtle?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
+      <img src="https://img.shields.io/github/stars/CRIMSONHydra/genai?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
     </td>
   </tr>
 </table>
