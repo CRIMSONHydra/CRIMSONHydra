@@ -42,14 +42,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/CRIMSONHydra/lecture-notes-plugin"><b>lecture-notes-plugin</b></a><br/>
-      <sub>Claude Code plugin: lecture transcripts, recordings and slides into Basic and Advanced PDF notes</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/github/stars/CRIMSONHydra/lecture-notes-plugin?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/CRIMSONHydra/story-bytes"><b>story-bytes</b></a><br/>
       <sub>No description yet.</sub><br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/github/stars/CRIMSONHydra/story-bytes?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/CRIMSONHydra/lecture-notes-plugin"><b>lecture-notes-plugin</b></a><br/>
+      <sub>Claude Code plugin: lecture transcripts, recordings and slides into Basic and Advanced PDF notes</sub><br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" /> <img src="https://img.shields.io/github/stars/CRIMSONHydra/lecture-notes-plugin?style=flat-square&color=dc143c&label=%E2%98%85" alt="stars" />
     </td>
   </tr>
   <tr>
